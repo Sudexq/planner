@@ -1,0 +1,28 @@
+@for (day of days; track day.id) {
+<div>
+  <div class="border-1 m-2">
+    <div class="flex justify-between m-2">
+      <span class="text-lg font-semibold">{{ day.name | titlecase }}</span>
+      <span class="text-xs text-gray-400">{{ getSegment(day) }}</span>
+    </div>
+    <hr class="mx-2 text-gray-400" />
+    <div class="flex justify-between m-2">
+      <div>
+        <!-- add -->
+        <button
+          class="bg-pink-700 text-white px-4 py-1 rounded-2xl hover:bg-pink-900"
+          (click)="openModal()"
+        >
+          Add
+        </button>
+      </div>
+      <div></div>
+    </div>
+    <hr class="mx-2 text-gray-400" />
+    <div>list items</div>
+    <div></div>
+  </div>
+</div>
+} @empty {
+<p>Liste boş!</p>
+}
